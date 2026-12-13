@@ -1,0 +1,29 @@
+# Secrets and local configuration
+.env
+.env.*
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local bridge/runtime caches
+.cache/
+code/.cache/
+code/data_cache/
+code/traces/
+
+# Hackathon generated artifacts & submission archives (keep out of git per SUBMISSION.md)
+output.csv
+code.zip
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+submission-stage/
+log.txt
+test.py
